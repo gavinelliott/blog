@@ -36,7 +36,7 @@ The 'Head of Role' role has significantly changed in the last couple of years. I
 
 ### The Team
 
-![DWP Design Meetup in 2019](/images/meetup.jpg)
+![DWP Design Meetup in 2019](/images/dwp-design-meetup-v1.webp)
 
 I've been involved in almost every hire we've made as a design team and I can remember every interview. An incredible team has been assembled to do great work and as much as I'll miss being their Head of Role, I'm excited for what the possibilities are in the new work.
 

@@ -3,7 +3,7 @@ title: 'Impostor Syndrome'
 description: 'A personal talk by Gavin Elliott about recognising impostor syndrome, its impact on work and life and learning to handle it.'
 ---
 
-![impostor-syndrome](/impostor-syndrome-talk.jpg)
+<img src="/images/impostor-syndrome-talk-v1-768.webp" srcset="/images/impostor-syndrome-talk-v1-480.webp 480w, /images/impostor-syndrome-talk-v1-768.webp 768w, /images/impostor-syndrome-talk-v1-1024.webp 1024w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1080px) 67vw, 760px" alt="Me speaking to an audience about mental health" width="1024" height="768" decoding="async" />
 
 ## Talk Description
 

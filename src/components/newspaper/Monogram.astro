@@ -1,0 +1,237 @@
+---
+import f1 from './assets/badge-f1.webp?url';
+import senna from './assets/badge-senna.webp?url';
+import optimus from './assets/badge-optimus.webp?url';
+import thundercats from './assets/badge-thundercats.webp?url';
+import arthur from './assets/badge-arthur.webp?url';
+
+const badges = [
+  { label: 'Formula One', src: f1 },
+  { label: 'Ayrton Senna', src: senna },
+  { label: 'Optimus Prime', src: optimus },
+  { label: 'ThunderCats', src: thundercats },
+  { label: 'King Arthur', src: arthur },
+];
+---
+<div class="badge-holder" data-badges={JSON.stringify(badges)}>
+  <button class="monogram" type="button" aria-label="Reveal a surprise badge" disabled>
+    <span class="badge-inner" aria-hidden="true">
+      <span class="badge-face">
+        <span class="badge-initials">GE</span><i></i><i></i><i></i>
+      </span>
+      <span class="badge-reveal"><img alt="" width="192" height="192" /></span>
+    </span>
+  </button>
+  <span class="badge-caption" aria-hidden="true"></span>
+  <span class="badge-status" role="status"></span>
+</div>
+
+<script>
+  type Badge = { label: string; src: string };
+  const holder = document.querySelector<HTMLElement>('[data-badges]')!;
+  const button = holder.querySelector<HTMLButtonElement>('.monogram')!;
+  const artwork = holder.querySelector<HTMLImageElement>('img')!;
+  const caption = holder.querySelector<HTMLElement>('.badge-caption')!;
+  const status = holder.querySelector<HTMLElement>('.badge-status')!;
+  const badges: Badge[] = JSON.parse(holder.dataset.badges!);
+  const prepared = new Map<Badge, Promise<boolean>>();
+  let deck: Badge[] = [];
+  let previous: Badge | undefined;
+  let hovering = false;
+  let pinned = false;
+  let revision = 0;
+
+  function previewNext() {
+    if (deck.length === 0) {
+      deck = [...badges];
+      for (let index = deck.length - 1; index > 0; index--) {
+        const swap = Math.floor(Math.random() * (index + 1));
+        [deck[index], deck[swap]] = [deck[swap], deck[index]];
+      }
+      if (deck[0] === previous) {
+        [deck[0], deck[1]] = [deck[1], deck[0]];
+      }
+    }
+    const next = deck[0];
+    if (!prepared.has(next)) {
+      const image = new Image();
+      image.fetchPriority = 'low';
+      image.src = next.src;
+      prepared.set(next, image.decode().then(() => true, () => {
+        prepared.delete(next);
+        return false;
+      }));
+    }
+    return next;
+  }
+
+  async function reveal(announce = false) {
+    const current = ++revision;
+    const next = previewNext();
+    deck.shift();
+    previous = next;
+    const ready = await prepared.get(next);
+    if (current !== revision || !ready) return;
+    artwork.src = next.src;
+    caption.textContent = next.label;
+    if (announce) status.textContent = next.label;
+    holder.dataset.revealed = '';
+    previewNext();
+  }
+
+  function reset() {
+    revision++;
+    pinned = false;
+    delete holder.dataset.revealed;
+    status.textContent = '';
+  }
+
+  button.disabled = false;
+  previewNext();
+  button.addEventListener('pointerenter', event => {
+    if (event.pointerType !== 'mouse') return;
+    hovering = true;
+    if (!pinned) void reveal();
+  });
+  button.addEventListener('pointerleave', () => {
+    hovering = false;
+    if (!pinned) reset();
+  });
+  button.addEventListener('click', event => {
+    pinned = event.detail === 0 || !hovering;
+    void reveal(true);
+  });
+  button.addEventListener('blur', () => {
+    if (pinned) reset();
+  });
+  document.addEventListener('pointerdown', event => {
+    if (pinned && !event.composedPath().includes(button)) reset();
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && (hovering || pinned)) reset();
+  });
+</script>
+
+<style>
+  .badge-holder {
+    position: relative;
+    flex: 0 0 auto;
+    width: 132px;
+    height: 120px;
+  }
+  .monogram {
+    display: block;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    border-radius: 18px 3px;
+    background: none;
+    color: var(--ink);
+    perspective: 420px;
+    transform: skewX(-8deg);
+  }
+  .badge-inner {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    transform-style: preserve-3d;
+    transition: transform 320ms cubic-bezier(.2, .7, .25, 1);
+  }
+  .badge-face,
+  .badge-reveal {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    border-radius: 18px 3px;
+    backface-visibility: hidden;
+  }
+  .badge-face {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: var(--green);
+    color: var(--paper);
+    padding: 8px 11px;
+  }
+  .badge-initials {
+    display: block;
+    font: 400 72px/.85 var(--display);
+    letter-spacing: -7px;
+  }
+  .badge-face i {
+    display: block;
+    height: 4px;
+    margin-top: 5px;
+    background: var(--paper);
+    transform: rotate(-12deg) translateX(10px);
+  }
+  .badge-face i:nth-of-type(2) { transform: rotate(-12deg) translateX(25px); }
+  .badge-face i:nth-of-type(3) { transform: rotate(-12deg) translateX(40px); }
+  .badge-reveal {
+    display: grid;
+    place-items: center;
+    border: 2px solid var(--ink);
+    background: var(--yellow);
+    transform: rotateY(180deg);
+  }
+  .badge-reveal img {
+    display: block;
+    width: 95%;
+    height: 95%;
+    object-fit: contain;
+    transform: skewX(8deg);
+  }
+  .badge-caption {
+    position: absolute;
+    z-index: 2;
+    right: 0;
+    bottom: -4px;
+    padding: 4px 7px;
+    border: 1px solid var(--ink);
+    background: var(--paper);
+    box-shadow: 2px 2px 0 var(--ink);
+    color: var(--ink);
+    font: 700 11px/1.25 var(--ui);
+    white-space: nowrap;
+    pointer-events: none;
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(3px) rotate(-4deg);
+  }
+  [data-revealed] .badge-inner { transform: rotateY(180deg); }
+  [data-revealed] .badge-caption {
+    transform: rotate(-4deg);
+    visibility: visible;
+    opacity: 1;
+    transition: transform 160ms 145ms ease, opacity 160ms 145ms ease;
+  }
+  .badge-status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  @media (max-width: 1100px) {
+    .badge-holder { width: 100px; height: 93px; }
+    .badge-initials { font-size: 55px; letter-spacing: -5px; }
+    .badge-face i { height: 3px; margin-top: 4px; }
+  }
+  @media (max-width: 760px) {
+    .badge-holder { width: 52px; height: 52px; }
+    .monogram, .badge-face, .badge-reveal { border-radius: 9px 2px; }
+    .badge-face { padding: 5px; }
+    .badge-initials { font-size: 33px; letter-spacing: -3px; }
+    .badge-face i { height: 2px; margin-top: 2px; }
+    .badge-face i:nth-of-type(2) { transform: rotate(-12deg) translateX(16px); }
+    .badge-face i:nth-of-type(3) { transform: rotate(-12deg) translateX(22px); }
+    .badge-caption { bottom: -9px; font-size: 10px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .badge-inner, .badge-caption { transition: none; }
+  }
+</style>

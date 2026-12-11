@@ -28,7 +28,7 @@ Let's talk about the nature reserve analogy I mentioned earlier.
 
 Below you'll see a large nature reserve. It opened in 2021, was well designed and functioned well.
 
-![Nature-Reserve](/images/reserve-1.png)
+![Nature-Reserve](/images/nature-reserve-1-v1.webp)
 
 It met all of the recognised needs of its visitors:
 
@@ -43,7 +43,7 @@ It met all of the recognised needs of its visitors:
 
 In the summer of 2022 the nature reserve was extended. The design and build was done by a different provider to the original reserve.
 
-![Nature-Reserve](/images/reserve-2.png)
+![Nature-Reserve](/images/nature-reserve-2-v1.webp)
 
 Over time visitors had asked for 'more' out of the reserve. They wanted extra parts for activities like a climbing wall, a few more routes and some land for camping overnight but all with the same needs as the original part of the reserve. A small yet functional addition was made.
 
@@ -61,7 +61,7 @@ There were also a couple of near misses with visitors wandering in the wrong dir
 
 After a consultation in the early part of 2023 another application was made to extend the reserve farther north to add in more activities like white water rafting, paddle boarding and fishing areas and add in some new routes to the reserve.
 
-![Nature-Reserve](/images/reserve-3.png)
+![Nature-Reserve](/images/nature-reserve-3-v1.webp)
 
 Again, feedback came in once it opened up and people loved the activities. Whilst new bridges had been erected to connect the reserve, visitors complained about the lack of a direct connection between the newest section and the oldest. Some feedback was provided from a safety perspective that if there was an emergency there was no quick way to get to the medical center at the heart of the reserve and yet again routes which had been created were slightly unsafe and were the "long way round".
 

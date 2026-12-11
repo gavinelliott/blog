@@ -2,6 +2,7 @@
 import { apps } from './apps';
 import { getCollection } from 'astro:content';
 import Graphic from './Graphic.astro';
+import cassette from './assets/cassette.webp?url';
 
 
 
@@ -47,8 +48,25 @@ const sides = sideIds.map(id=>posts.find(p=>p.id === id)).filter(Boolean);
         </section>
 
         <section class="culture" aria-label="Books and talks">
-          <a href="/recommended-reads/" class="books-feature"><div><h2>Good books.<br/>Dog-eared.</h2><p>Books that have stuck with me. On design, people and doing good work.</p><span class="text-link">Book recommendations <span aria-hidden="true">→</span></span></div><div class="book-stack" aria-hidden="true"><img src="/the-making-of-a-manager.jpg" alt="" width="120" height="180" loading="lazy"/><img src="/the-laws-of-simplicity-book.jpg" alt="" width="120" height="180" loading="lazy"/></div></a>
-          <a href="/speaking/" class="talks-feature"><div><h2>On the<br/>record.</h2><p>Talks, conversations and a few things I’ve learned along the way.</p><span class="text-link">Explore the talks <span aria-hidden="true">→</span></span></div><Graphic kind="cassette" /></a>
+          <a href="/recommended-reads/" class="books-feature">
+            <div>
+              <h2>Good books.<br/>Dog-eared.</h2>
+              <p>Books that have stuck with me. On design, people and doing good work.</p>
+              <span class="text-link">Book recommendations <span aria-hidden="true">→</span></span>
+            </div>
+            <div class="book-stack" aria-hidden="true">
+              <span class="book"><img src="/the-making-of-a-manager.jpg" alt="" width="312" height="500" loading="lazy" decoding="async" /></span>
+              <span class="book"><img src="/the-laws-of-simplicity-book.jpg" alt="" width="345" height="499" loading="lazy" decoding="async" /></span>
+            </div>
+          </a>
+          <a href="/speaking/" class="talks-feature">
+            <div>
+              <h2>On the<br/>record.</h2>
+              <p>Talks, conversations and a few things I’ve learned along the way.</p>
+              <span class="text-link">Explore the talks <span aria-hidden="true">→</span></span>
+            </div>
+            <img class="cassette-photo" src={cassette} alt="" width="640" height="427" loading="lazy" decoding="async" />
+          </a>
         </section>
 
         <section class="archive" aria-label="Explore the archive"><div class="archive-symbol"><Graphic kind="sun" /></div><h2>The archive</h2><p>A deeper dive into the back catalogue. Older writing, ideas and things worth another look.</p><a href="/writing/" id="surprise" class="surprise" data-posts={JSON.stringify(posts.map(p=>`/blog/${p.id}/`))}>Surprise me <span aria-hidden="true">→</span></a></section>
@@ -65,15 +83,90 @@ const sides = sideIds.map(id=>posts.find(p=>p.id === id)).filter(Boolean);
     object-fit: contain;
     transform: rotate(-6deg);
   }
+  .book-stack {
+    width: 44%;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 0;
+    perspective: 600px;
+  }
+  .book {
+    --depth: 10px;
+    --angle: -9deg;
+    --turn: 25deg;
+    position: relative;
+    display: block;
+    width: 46%;
+    max-width: 140px;
+    transform: rotateZ(var(--angle)) rotateY(0deg);
+    transform-style: preserve-3d;
+    transition: transform 280ms ease-out;
+  }
+  .book + .book {
+    --angle: 9deg;
+    --turn: -25deg;
+    margin: 22px 0 0 2px;
+  }
+  .book img {
+    display: block;
+    width: 100%;
+    height: auto;
+    box-shadow: 2px 3px 0 var(--ink);
+  }
+  .book::before, .book::after {
+    content: "";
+    position: absolute;
+    inset-block: 2px;
+    width: var(--depth);
+    background: repeating-linear-gradient(90deg, #efe7d0 0 1px, #c7bb9e 1px 2px, #e2d8bf 2px 3px);
+    border-bottom: 2px solid var(--ink);
+  }
+  .book::before {
+    right: 100%;
+    transform: rotateY(-90deg);
+    transform-origin: right;
+  }
+  .book::after {
+    left: 100%;
+    transform: rotateY(90deg);
+    transform-origin: left;
+  }
+  .cassette-photo {
+    display: block;
+    width: 48%;
+    height: auto;
+    flex-shrink: 0;
+    object-fit: contain;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .books-feature:focus-visible .book {
+      transform: translateY(-7px) rotateZ(var(--angle)) rotateY(var(--turn));
+    }
+    @media (hover: hover) {
+      .books-feature:hover .book {
+        transform: translateY(-7px) rotateZ(var(--angle)) rotateY(var(--turn));
+      }
+    }
+  }
   @media (max-width: 1100px) {
     .mini-ad .brand-icon { width: 76px; height: 76px; flex-basis: 76px; }
   }
   @media (max-width: 760px) {
+    .book-stack { width: 39%; }
+    .culture > a > div:first-child { min-width: 0; }
+    .cassette-photo { width: 42%; }
     .nameplate { gap: 8px; }
     .nameplate > a { font-size: 8.8vw; min-width: 0; }
-    .monogram { width: 52px; height: 52px; }
     .mini-ad .brand-icon { width: 88px; height: 88px; max-width: 30%; flex-basis: 88px; }
-    .seek .brand-icon { background: var(--paper); border-radius: 18%; transform: rotate(5deg); }
+  }
+  @media (max-width: 430px) {
+    .roundtails { grid-template-columns: minmax(0, 1fr); }
+    .ad-copy h2 { font-size: clamp(28px, 9.6vw, 42px); }
+    .culture h2 { font-size: clamp(27px, 8.5vw, 37px); }
+    .archive h2 { font-size: clamp(29px, 9vw, 39px); }
+    .archive-symbol { width: 48px; }
   }
 </style>
 

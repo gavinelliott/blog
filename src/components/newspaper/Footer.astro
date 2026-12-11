@@ -1,0 +1,283 @@
+---
+import roadside from './assets/footer-roadside.webp?url';
+
+const channels = [
+  { id: 'design', label: 'Design', description: 'Design, leadership and making things that work.', links: [{ label: 'Design leadership', href: '/writing/design-leadership/' }, { label: 'See the work', href: '/work/' }] },
+  { id: 'dogs', label: 'Dogs', description: 'Pax, good walks and something I’m building for dog walkers.', links: [{ label: 'Meet Pax', href: '/about/#pax' }, { label: 'Explore Roundtails', href: '/work/roundtails/' }] },
+  { id: 'words', label: 'Words', description: 'Things I’ve written, books I’ve dog-eared and talks I’ve given.', links: [{ label: 'Browse the writing', href: '/writing/' }, { label: 'Find a good book', href: '/recommended-reads/' }, { label: 'Explore the talks', href: '/speaking/' }] },
+  { id: 'games', label: 'Games', description: 'Find something, photograph it or help a pigeon toss a coin.', links: [{ label: 'Find Seek', href: '/work/#seek' }, { label: 'Find Pigeon Toss', href: '/work/#pigeon-toss' }] },
+  { id: 'green', label: 'Green', description: 'A favourite colour with a whole website attached.', links: [{ label: 'How green?', href: '/about/#green' }] },
+];
+const detours = [
+  { title: 'A letter from the future', href: '/blog/a-letter-from-the-future/' },
+  { title: 'Gav, do you still design?', href: '/blog/gav-do-you-still-design/' },
+  { title: 'Treating the symptom, keeping the problem', href: '/blog/treating-the-symptom-keeping-the-problem/' },
+  { title: 'You cannot AI your way out of the wrong problem', href: '/blog/you-cannot-ai-your-way-out-of-the-wrong-problem/' },
+];
+---
+<footer class="roadside-footer">
+  <div class="roadside-board">
+    <div class="roadside-header">
+      <div class="roadside-sign">
+        <p class="eyebrow">Gav Elliott · North East England</p>
+        <h2>Gan on,<br/>then<span>.</span></h2>
+      </div>
+      <img class="roadside-art" src={roadside} alt="A red and blue truck, an armoured lion, Pax, a driver in Senna’s yellow helmet and a crowned knight at a roadside marquee beneath the Tyne Bridge." width="900" height="600" loading="lazy" decoding="async" />
+    </div>
+
+    <div class="roadside-controls">
+      <div class="roadside-tuner">
+        <fieldset>
+          <legend>Pick a channel</legend>
+          <div class="roadside-channels">
+            {channels.map((channel, index) => (
+              <label>
+                <input type="radio" name="footer-channel" value={channel.id} checked={index === 0} />
+                <span>{channel.label}</span>
+              </label>
+            ))}
+          </div>
+        </fieldset>
+        <div class="roadside-panels">
+          {channels.map(channel => (
+            <div class="roadside-panel" data-channel={channel.id}>
+              <p>{channel.description}</p>
+              <ul>
+                {channel.links.map(link => <li><a href={link.href}>{link.label} <span aria-hidden="true">→</span></a></li>)}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div class="roadside-detour" data-detours={JSON.stringify(detours)}>
+        <button type="button" class="roadside-detour-button" hidden>Take a detour <span aria-hidden="true">↻</span></button>
+        <p class="roadside-result"><a href="/writing/">Browse the archive →</a></p>
+        <p class="roadside-announcement" role="status"></p>
+        <label class="roadside-night">
+          <input type="checkbox" name="footer-after-dark" />
+          <span>After dark</span>
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <nav class="roadside-utility" aria-label="Footer">
+    <a class="roadside-top" href="#top">Back to the top <span aria-hidden="true">↑</span></a>
+    <a href="/privacy-policy/">Privacy</a>
+    <a href="/sitemap/">Sitemap</a>
+    <a href="/rss.xml">RSS</a>
+  </nav>
+</footer>
+
+<script>
+  const detour = document.querySelector<HTMLElement>('[data-detours]')!;
+  const detours: { title: string; href: string }[] = JSON.parse(detour.dataset.detours!);
+  const button = detour.querySelector<HTMLButtonElement>('button')!;
+  const result = detour.querySelector<HTMLElement>('.roadside-result')!;
+  const announcement = detour.querySelector<HTMLElement>('[role="status"]')!;
+  let previous = -1;
+
+  button.hidden = false;
+  button.addEventListener('click', () => {
+    const choices = previous === -1 ? detours.length : detours.length - 1;
+    const pick = Math.floor(Math.random() * choices);
+    previous = previous !== -1 && pick >= previous ? pick + 1 : pick;
+
+    const { title, href } = detours[previous];
+    const link = document.createElement('a');
+    link.href = href;
+    link.textContent = title + ' →';
+    result.replaceChildren(link);
+    announcement.textContent = 'Detour: ' + title;
+  });
+</script>
+
+<style>
+  .roadside-footer {
+    margin: 18px 0 0;
+    padding: 12px 0 16px;
+    border-top: 3px solid var(--ink);
+  }
+  .roadside-board {
+    --sign-background: var(--green);
+    --sign-colour: var(--paper);
+    --sign-accent: var(--yellow);
+    background: var(--sign-background);
+    color: var(--sign-colour);
+    border: 2px solid var(--ink);
+  }
+  .roadside-header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+    padding: clamp(18px, 4vw, 54px);
+    overflow: hidden;
+  }
+  .roadside-sign { min-width: 0; }
+  .roadside-sign .eyebrow {
+    display: inline-block;
+    max-width: 100%;
+    padding: 7px 10px;
+    margin-bottom: clamp(10px, 2vw, 24px);
+    background: var(--sign-accent);
+    color: var(--ink);
+    transform: skewX(-6deg);
+  }
+  .roadside-sign h2 {
+    font: 400 clamp(48px, 9vw, 128px)/.84 var(--display);
+    letter-spacing: -.06em;
+    text-transform: uppercase;
+  }
+  .roadside-sign h2 span { color: var(--sign-accent); }
+  .roadside-art {
+    display: block;
+    width: 100%;
+    height: auto;
+    transform: rotate(-4deg);
+    transition: transform 280ms cubic-bezier(.2, .75, .35, 1.4), filter 220ms ease;
+  }
+  .roadside-controls {
+    display: grid;
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+    border-top: 2px solid var(--ink);
+    background: var(--paper);
+    color: var(--ink);
+  }
+  .roadside-tuner, .roadside-detour { padding: clamp(16px, 2.4vw, 34px); }
+  .roadside-detour {
+    display: grid;
+    gap: 10px;
+    align-content: start;
+    justify-items: start;
+    border-left: 2px solid var(--ink);
+  }
+  .roadside-tuner fieldset { min-width: 0; padding: 0; border: 0; margin: 0; }
+  .roadside-tuner legend {
+    padding: 0;
+    margin-bottom: 10px;
+    font: 700 13px/1.4 var(--ui);
+    text-transform: uppercase;
+    letter-spacing: .06em;
+  }
+  .roadside-channels { display: flex; flex-wrap: wrap; gap: 7px; }
+  .roadside-channels label { position: relative; cursor: pointer; }
+  .roadside-channels input, .roadside-night input, .roadside-announcement {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
+    overflow: hidden;
+    white-space: nowrap;
+  }
+  .roadside-channels span {
+    display: grid;
+    min-height: 44px;
+    place-items: center;
+    padding: 4px 12px;
+    border: 1px solid var(--ink);
+    background: var(--paper);
+    font: 400 clamp(16px, 2vw, 24px)/1 var(--display);
+    text-transform: uppercase;
+  }
+  .roadside-channels input:checked + span {
+    background: var(--green);
+    color: var(--paper);
+    box-shadow: inset 0 -4px var(--yellow);
+  }
+  .roadside-channels input:focus-visible + span, .roadside-night input:focus-visible + span {
+    outline: 3px solid var(--ink);
+    outline-offset: 3px;
+  }
+  .roadside-panel { display: none; padding-top: 12px; }
+  .roadside-tuner:has([value=design]:checked) [data-channel=design],
+  .roadside-tuner:has([value=dogs]:checked) [data-channel=dogs],
+  .roadside-tuner:has([value=words]:checked) [data-channel=words],
+  .roadside-tuner:has([value=games]:checked) [data-channel=games],
+  .roadside-tuner:has([value=green]:checked) [data-channel=green] { display: block; }
+  .roadside-panels { min-height: 92px; }
+  .roadside-panel ul { display: flex; flex-wrap: wrap; gap: 0 16px; padding: 0; margin: 3px 0 0; list-style: none; }
+  .roadside-panel a, .roadside-utility a {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    min-height: 44px;
+    font: 700 14px/1.4 var(--ui);
+  }
+  .roadside-panel a { color: var(--green); }
+  .roadside-detour-button {
+    padding: 9px 14px;
+    border: 2px solid var(--ink);
+    box-shadow: 4px 4px 0 var(--ink);
+    background: var(--yellow);
+    min-height: 44px;
+    font: 400 clamp(19px, 2vw, 25px)/1 var(--display);
+    text-transform: uppercase;
+  }
+  .roadside-detour-button:active { box-shadow: 1px 1px 0 var(--ink); transform: translate(3px,3px); }
+  .roadside-result { align-content: center; min-height: 48px; font-size: 16px; }
+  .roadside-result a { color: var(--green); }
+  .roadside-night { position: relative; display: inline-flex; cursor: pointer; }
+  .roadside-night span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    font: 700 13px/1.4 var(--ui);
+  }
+  .roadside-night span::before {
+    content: "";
+    display: block;
+    width: 34px;
+    height: 19px;
+    border: 1px solid var(--ink);
+    border-radius: 12px;
+    background: radial-gradient(circle at 8px 50%, var(--ink) 0 5px, transparent 5.5px);
+  }
+  .roadside-night input:checked + span::before {
+    background: radial-gradient(circle at 24px 50%, var(--yellow) 0 5px, transparent 5.5px), var(--green);
+  }
+  .roadside-board:has([name=footer-after-dark]:checked) {
+    --sign-background: #131a14;
+    --sign-accent: #ffe568;
+  }
+  .roadside-board:has([name=footer-after-dark]:checked) .roadside-art {
+    transform: rotate(0);
+    filter: drop-shadow(0 0 14px #f3d33180);
+  }
+  .roadside-board:has([name=footer-after-dark]:checked) .roadside-sign h2 span {
+    text-shadow: 0 0 12px var(--yellow);
+  }
+  .roadside-utility {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 18px;
+    padding-top: 6px;
+  }
+  .roadside-top { margin-right: auto; }
+  @supports not selector(:has(*)) {
+    .roadside-tuner fieldset, .roadside-night { display: none; }
+    .roadside-panel { display: block; }
+  }
+  @media (max-width: 760px) {
+    .roadside-controls { grid-template-columns: minmax(0, 1fr); }
+    .roadside-detour { border-left: 0; border-top: 2px solid var(--ink); }
+    .roadside-header { gap: 10px; }
+    .roadside-sign h2 { font-size: clamp(34px, 9vw, 68px); }
+    .roadside-sign .eyebrow { font-size: 10px; }
+    .roadside-channels span { padding-inline: 9px; }
+  }
+  @media (max-width: 430px) {
+    .roadside-header { grid-template-columns: minmax(0, 1fr); }
+    .roadside-sign h2 { font-size: clamp(50px, 15vw, 64px); }
+    .roadside-art { width: min(100%, 340px); justify-self: center; }
+    .roadside-utility .roadside-top { flex-basis: 100%; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .roadside-art { transition: none; }
+    .roadside-board:has([name=footer-after-dark]:checked) .roadside-art { transform: rotate(-4deg); }
+    .roadside-detour-button:active { transform: none; }
+  }
+</style>

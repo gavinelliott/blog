@@ -1,0 +1,83 @@
+---
+interface Props {
+  videoId: string;
+  title: string;
+  poster: string;
+}
+
+const { videoId, title, poster } = Astro.props;
+---
+<div class="podcast-video">
+  <a class="podcast-preview" href={`https://www.youtube.com/watch?v=${videoId}`} data-video-id={videoId} data-video-title={title} aria-label={`Play ${title}`}>
+    <img src={poster} alt="" width="640" height="360" loading="lazy" decoding="async" />
+    <span class="podcast-play" aria-hidden="true"><i></i> Play episode</span>
+  </a>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLAnchorElement>('.podcast-preview').forEach(preview => {
+    preview.addEventListener('click', event => {
+      if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const { videoId, videoTitle } = preview.dataset;
+      if (!videoId || !videoTitle) return;
+      event.preventDefault();
+
+      const player = document.createElement('iframe');
+      player.title = videoTitle;
+      player.allow = 'autoplay; encrypted-media; picture-in-picture';
+      player.allowFullscreen = true;
+      player.referrerPolicy = 'strict-origin-when-cross-origin';
+      player.src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1`;
+      preview.replaceWith(player);
+      player.focus();
+    });
+  });
+</script>
+
+<style>
+  .podcast-video {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    background: var(--ink);
+    margin: 0 0 16px;
+  }
+  .podcast-preview, .podcast-video :global(iframe) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+  .podcast-preview {
+    display: grid;
+    align-items: end;
+    justify-items: start;
+    padding: 12px;
+    text-decoration: none;
+  }
+  .podcast-preview img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .podcast-play {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    background: var(--yellow);
+    color: var(--ink);
+    padding: 9px 12px;
+    font: 700 14px/1.4 var(--ui);
+  }
+  .podcast-play i {
+    width: 0;
+    height: 0;
+    border-block: 6px solid transparent;
+    border-left: 10px solid currentColor;
+  }
+  .podcast-preview:hover .podcast-play,
+  .podcast-preview:focus-visible .podcast-play { text-decoration: underline; }
+</style>

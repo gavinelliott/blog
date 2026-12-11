@@ -6,6 +6,7 @@
     "books": [
       {
         "title": "This is Service Design Thinking: Basics-Tools-Cases",
+        "summary": "An introduction to service design, with tools and case studies for understanding how people experience a service.",
         "cover": "/images/this-is-service-design-thinking-book-cover.jpg",
         "url": "https://amzn.to/2IBcGxs",
         "paragraphs": [
@@ -15,6 +16,7 @@
       },
       {
         "title": "Org Design for Design Orgs: Building and Managing in-House Teams: Building and Managing In-House Design Teams",
+        "summary": "A practical guide to structuring and managing an in-house design team as it grows.",
         "cover": "/images/org-design-for-design-orgs.jpg",
         "url": "https://amzn.to/3nrDRK5",
         "paragraphs": [
@@ -24,6 +26,7 @@
       },
       {
         "title": "Digitizing Government: Understanding and Implementing New Digital Business Models",
+        "summary": "A look at how governments can use digital technology to improve public services and change how they operate.",
         "cover": "/images/digitizing-government.jpg",
         "url": "https://amzn.to/36zJnUh",
         "paragraphs": [
@@ -33,6 +36,7 @@
       },
       {
         "title": "This is Service Design Doing",
+        "summary": "A hands-on guide to researching, prototyping and implementing better services with your team.",
         "cover": "/images/this-is-service-design-doing.jpg",
         "url": "https://amzn.to/38X2oD1",
         "paragraphs": [
@@ -43,6 +47,7 @@
       },
       {
         "title": "The Service Innovation Handbook: Action-oriented Creative Thinking Toolkit for Service Organizations",
+        "summary": "A toolkit for getting teams to explore service problems together and try out new ways of working.",
         "cover": "/images/the-service-innovation-handbook.jpg",
         "url": "https://amzn.to/3lyLNbY",
         "paragraphs": [
@@ -59,7 +64,8 @@
     "books": [
       {
         "title": "Microinteractions",
-        "cover": "/images/microinteractions.jpg",
+        "summary": "A guide to designing the small moments that make digital products easier and more satisfying to use.",
+        "cover": "/images/microinteractions.jpg?v=2",
         "url": "https://amzn.to/36N0qkZ",
         "paragraphs": [
           "It’s the little things that turn a good digital product into a great one. With this full color practical book, you’ll learn how to design effective microinteractions: the small details that exist inside and around features. How can users change a setting? How do they turn on mute, or know they have a new email message?",
@@ -68,7 +74,8 @@
       },
       {
         "title": "Articulating Design Decisions",
-        "cover": "/images/articulating-design-decisions.jpg",
+        "summary": "A guide to explaining your design decisions and having better conversations with the people who shape the work.",
+        "cover": "/images/articulating-design-decisions.jpg?v=2",
         "url": "https://amzn.to/2NRMBJn",
         "paragraphs": [
           "Talking to people about your designs might seem like a basic skill, but it can be difficult to do efficiently and well. And, in many cases, how you communicate about your work with stakeholders, clients, and other non-designers is more critical than the designs themselves—simply because the most articulate person usually wins.",
@@ -77,7 +84,8 @@
       },
       {
         "title": "Product Design for the Web",
-        "cover": "/images/product-design-for-the-web.jpg",
+        "summary": "An introduction to taking a web product from an idea through design and launch.",
+        "cover": "/images/product-design-for-the-web.jpg?v=2",
         "url": "https://www.amazon.co.uk/gp/product/0321929039/ref=as_li_tl?ie=UTF8&camp=1634&creative=19450&creativeASIN=0321929039&linkCode=as2&tag=gaelmywo-21&linkId=TWAW6XQ2LGU64SLH",
         "paragraphs": [
           "Web designers are no longer just web designers. To create a successful web product that’s as large as Etsy, Facebook, Twitter, or Pinterest–or even as small as a tiny app–you need to know more than just HTML and CSS. You need to understand how to create meaningful online experiences so that users want to come back again and again."
@@ -85,7 +93,8 @@
       },
       {
         "title": "More Human: Designing a World Where People Come First",
-        "cover": "/images/more-human.jpg",
+        "summary": "A case for making government, business and public services work on a more human scale.",
+        "cover": "/images/more-human.jpg?v=2",
         "url": "https://www.amazon.co.uk/gp/product/0753556782/ref=as_li_tl?ie=UTF8&camp=1634&creative=19450&creativeASIN=0753556782&linkCode=as2&tag=gaelmywo-21&linkId=HGDFGUZUMGIXIKHT",
         "paragraphs": [
           "In this powerful manifesto, Steve Hilton argues that the frustrations people feel with government, politics, their economic circumstances and their daily lives are caused by deep structural problems with the systems that dominate our modern world – systems that have become too big, bureaucratic and distant from the human scale. He shows how change is possible, offering us a more human way of living."
@@ -93,7 +102,8 @@
       },
       {
         "title": "User Story Mapping: Discover the Whole Story, Build the Right Product",
-        "cover": "/images/user-story-mapping.jpg",
+        "summary": "A practical way to map what users do and decide what to build first.",
+        "cover": "/images/user-story-mapping.jpg?v=2",
         "url": "https://www.amazon.co.uk/gp/product/1491904909/ref=as_li_tlie=UTF8&camp=1634&creative=19450&creativeASIN=1491904909&linkCode=as2&tag=gaelmywo-21&linkId=ZF5DWGZAP7DOJRWP",
         "paragraphs": [
           "User story mapping is a valuable tool for software development, once you understand why and how to use it. This insightful book examines how this often misunderstood technique can help your team stay focused on users and their needs without getting lost in the enthusiasm for individual product features.",
@@ -102,7 +112,8 @@
       },
       {
         "title": "Well-Designed",
-        "cover": "/images/well-designed.jpg",
+        "summary": "A guide to using empathy to understand what people need and design products they’ll want to use.",
+        "cover": "/images/well-designed.jpg?v=2",
         "url": "https://www.amazon.co.uk/gp/product/1625274793/ref=as_li_tl?ie=UTF8&camp=1634&creative=19450&creativeASIN=1625274793&linkCode=as2&tag=gaelmywo-21&linkId=VBRI577F3KTCMOIU",
         "paragraphs": [
           "In this refreshingly jargon-free and practical book, product design expert Jon Kolko maps out this process, demonstrating how it will help you and your team conceive and build successful, emotionally resonant products again and again.",
@@ -111,6 +122,7 @@
       },
       {
         "title": "The Laws of Simplicity",
+        "summary": "Ten principles for making products, technology and everyday experiences simpler.",
         "cover": "/images/the-laws-of-simplicity-book.jpg",
         "url": "https://amzn.to/32KebR9",
         "paragraphs": [
@@ -120,6 +132,7 @@
       },
       {
         "title": "Design Meets Disability",
+        "summary": "An exploration of what disability can teach designers about how products look, feel and work.",
         "cover": "/images/design-meets-disability.jpg",
         "url": "https://amzn.to/2jdJgoF",
         "paragraphs": [
@@ -129,6 +142,7 @@
       },
       {
         "title": "Design as Politics",
+        "summary": "An argument for rethinking the role of design in how we respond to political and environmental problems.",
         "cover": "/images/design-as-policitics.jpg",
         "url": "https://amzn.to/38GkAk5",
         "paragraphs": [
@@ -138,6 +152,7 @@
       },
       {
         "title": "The Non-Designer's Design Book",
+        "summary": "A beginner’s guide to using contrast, repetition, alignment and proximity to make clearer layouts.",
         "cover": "/images/the-non-designers-design-book.jpg",
         "url": "https://amzn.to/3ntJ43U",
         "paragraphs": [
@@ -154,6 +169,7 @@
     "books": [
       {
         "title": "Accessibility for Everyone",
+        "summary": "A practical introduction to building accessibility into the way you design and test websites.",
         "cover": "/images/accessibility-for-everyone.jpg",
         "url": "https://amzn.to/3pDc37F",
         "paragraphs": [
@@ -162,6 +178,7 @@
       },
       {
         "title": "A Web for Everyone: Designing Accessible User Experiences",
+        "summary": "A guide to designing accessible websites, with examples that connect inclusive design to everyday usability.",
         "cover": "/images/a-web-for-everyone.jpg",
         "url": "https://amzn.to/36AiU93",
         "paragraphs": [
@@ -170,6 +187,7 @@
       },
       {
         "title": "Inclusive Design Patterns",
+        "summary": "A collection of patterns for building web interfaces that work for more people.",
         "cover": "/images/inclusive-design-patterns.jpg",
         "url": "https://amzn.to/3kzOjNP",
         "paragraphs": [
@@ -186,6 +204,7 @@
     "books": [
       {
         "title": "The Making of a Manager: What to Do When Everyone Looks to You",
+        "summary": "Julie Zhuo draws on her first years as a manager to explain how to give feedback, run meetings and build a team.",
         "cover": "/images/the-making-of-a-manager.jpg",
         "url": "https://amzn.to/3pvhZiR",
         "paragraphs": [
@@ -196,7 +215,8 @@
       },
       {
         "title": "Turn the Ship Around!",
-        "cover": "/images/turn-the-ship-around.jpg",
+        "summary": "A submarine captain’s account of what happened when he gave his crew more say in how they worked.",
+        "cover": "/images/turn-the-ship-around.jpg?v=2",
         "url": "https://amzn.to/2CuKJRi",
         "paragraphs": [
           "Captain David Marquet was used to giving orders. In the high-stress environment of the USS Santa Fe, a nuclear-powered submarine, it was crucial his men did their job well. But the ship was dogged by poor morale, poor performance and the worst retention in the fleet.",
@@ -206,7 +226,8 @@
       },
       {
         "title": "American Icon",
-        "cover": "/images/american-icon.jpg",
+        "summary": "The story of how Alan Mulally led Ford through a turnaround during the financial crisis.",
+        "cover": "/images/american-icon.jpg?v=2",
         "url": "https://www.amazon.co.uk/gp/product/0307886050/ref=as_li_tl?ie=UTF8&camp=1634&creative=19450&creativeASIN=0307886050&linkCode=as2&tag=gaelmywo-21&linkId=ETLKA4OQTIFQACFF",
         "paragraphs": [
           "At the end of 2008, Ford Motor Company was just months away from running out of cash. With the auto industry careening toward ruin, Congress offered all three Detroit automakers a bailout. General Motors and Chrysler grabbed the taxpayer lifeline, but Ford decided to save itself.",
@@ -215,7 +236,8 @@
       },
       {
         "title": "How Google Works",
-        "cover": "/images/how-google-works.jpg",
+        "summary": "Two former Google executives share what they learnt about hiring, managing teams and making decisions as the company grew.",
+        "cover": "/images/how-google-works.jpg?v=2",
         "url": "https://www.amazon.co.uk/gp/product/B00J379F3O/ref=as_li_tl?ie=UTF8&camp=1634&creative=19450&creativeASIN=B00J379F3O&linkCode=as2&tag=gaelmywo-21&linkId=27BUM4ABWBNTVU5Z",
         "paragraphs": [
           "Both Eric Schmidt and Jonathan Rosenberg came to Google as seasoned Silicon Valley business executives, but over the course of a decade they came to see the wisdom in Coach John Wooden's observation that 'it's what you learn after you know it all that counts'. As they helped grow Google from a young start-up to a global icon, they relearned everything they knew about management. How Google Works is the sum of those experiences distilled into a fun, easy-to-read primer on corporate culture, strategy, talent, decision-making, communication, innovation, and dealing with disruption.",
@@ -224,7 +246,8 @@
       },
       {
         "title": "Onward",
-        "cover": "/images/onward.jpg",
+        "summary": "Howard Schultz recounts his return to Starbucks and how he tried to rebuild the business without losing its identity.",
+        "cover": "/images/onward.jpg?v=2",
         "url": "https://www.amazon.co.uk/gp/product/0470977647/ref=as_li_tl?ie=UTF8&camp=1634&creative=19450&creativeASIN=0470977647&linkCode=as2&tag=gaelmywo-21&linkId=VW2D5B5FPOK4UZ7B",
         "paragraphs": [
           "In 2008, Howard Schultz, the president and chairman of Starbucks, made the unprecedented decision to return as the CEO eight years after he stepped down from daily oversight of the company and became chairman. Concerned that Starbucks had lost its way, Schultz was determined to help it return to its core values and restore not only its financial health, but also its soul. In Onward, he shares the remarkable story of his return and the company's ongoing transformation under his leadership, revealing how, during one of the most tumultuous economic times in history, Starbucks again achieved profitability and sustainability without sacrificing humanity."
@@ -239,6 +262,7 @@
     "books": [
       {
         "title": "Radical Technologies: The Design of Everyday Life",
+        "summary": "Adam Greenfield examines how technologies such as smartphones and automation change everyday life and who holds power.",
         "cover": "/images/radical-technologies.jpg",
         "url": "https://amzn.to/2jH2jeO",
         "paragraphs": [
@@ -247,6 +271,7 @@
       },
       {
         "title": "Change by Design: How Design Thinking Transforms Organizations and Inspires Innovation",
+        "summary": "Tim Brown explains how teams can use design thinking to understand problems, test ideas and change how they work.",
         "cover": "/images/change-by-design-book.jpg",
         "url": "https://amzn.to/2jL2Yfq",
         "paragraphs": [

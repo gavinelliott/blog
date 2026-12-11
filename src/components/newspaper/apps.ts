@@ -12,11 +12,6 @@ export const moreApps = [
     "href": "https://apps.apple.com/gb/app/dealsheet-ai/id6756220992"
   },
   {
-    "name": "HookSmith AI",
-    "description": "Hooks, scripts and videos for your content.",
-    "href": "https://apps.apple.com/app/hooksmithai/id6756628971"
-  },
-  {
     "name": "Lowkey You",
     "description": "Understand how you come across, quietly",
     "href": "https://apps.apple.com/us/app/lowkey-you/id6757365139"
@@ -43,5 +38,6 @@ export const apps = {
  cadence:{name:'Cadence',href:'https://apps.apple.com/us/app/cadence-habit-tracker/id6757691383',art:cadenceArt,description:'Make room for better habits.'},
  pigeon:{name:'Pigeon Toss',href:'https://apps.apple.com/gb/app/pigeon-toss-coin-toss-game/id6801862575',art:pigeonArt,description:'A coin-toss game.'},
  venue:{name:'ReadyVenue',href:'https://apps.apple.com/gb/app/readyvenue/id6812269465',art:venueArt,description:'Venue preparation for Martyn’s Law.'},
+ hooksmith:{name:'hooksmith',href:'https://hooksmithai.com',description:'Find the opening line for your next video, turn it into a script and record with a teleprompter on your iPhone.'},
  cv:{name:'CV Anywhere',href:'https://cvanywhere.com',description:'Build your CV, tailor it to a role and keep track of your applications.'}
 };

@@ -42,7 +42,7 @@ We work in two-week sprints. Having done this for a lot of years it is a natural
 
 The best way to break a two-week sprint down is to use a process wheel. This will get you going and then everything else becomes natural.
 
-![good product development](/images/product-development-wheel.jpg)
+![good product development](/images/product-development-wheel-v1.webp)
 
 You can mark out your 'wheel' with the 10 days you have available (two weeks minus weekends). Include the following (in no order);
 
