@@ -1,8 +1,15 @@
 ---
-title: 'Impostor Syndrome'
-description: 'Understanding and dealing with impostor syndrome in the design industry.'
+title: 'Impostor syndrome in design'
+description: 'My original 2017 article on self-doubt, overworking and feeling like a fraud as a designer, with a link to what I think about it now.'
+updatedDate: '2026-12-26'
 pubDate: '2017-11-04'
 heroImage: '/images/IMG_4898.jpg'
+---
+
+**A note from December 2026.** I wrote this in 2017, when I was giving [a talk about impostor syndrome](/talks/imposter-syndrome/). There’s a line towards the end that says “Impostor syndrome is real.” I wouldn’t write that line today. [Getting diagnosed as autistic](/blog/getting-diagnosed-as-autistic-as-an-adult/) gave me a different explanation for much of what I’d been describing. [Here’s what changed for me](/blog/i-dont-think-about-impostor-syndrome-in-the-same-way-anymore/).
+
+The article below is from 2017. The references to funding and waiting times are from that period too.
+
 ---
 
 This article will be one of the most important you've read about impostor syndrome and mental health in our industry.
@@ -15,7 +22,7 @@ It will cover several points;
 - how to deal with it
 - how to begin overcome it
 
-### Current Status
+### The situation in 2017
 
 A recent report published by the Varkey Foundation suggested young people in the UK have some of the poorest mental well-being in the world.
 
@@ -49,19 +56,19 @@ There are several traits and behaviour associated with impostor syndrome. If you
 
 #### You have difficulty accepting praise
 
-![imposter-syndrome-1](/images/imposter-syndrome-1.001-1.jpeg)
+![You have difficulty accepting praise](/images/imposter-syndrome-1.001-1.jpeg)
 
 Ever been praised for doing a piece of work only to completely discount the praise you've been given? It's not about being modest with 'the impostor', as 'the impostor genuinely feels unworthy.
 
 #### You discount your success
 
-![imposter-syndrome-2](/images/imposter-syndrome-2.001.jpeg)
+![You discount your success](/images/imposter-syndrome-2.001.jpeg)
 
 You may have heard yourself say "it wasn't really me who managed to do something successfully, it was everyone around me". You push your successes away in fear that it might open the fraud door.
 
 #### You're an overworker
 
-![imposter-syndrome-3](/images/imposter-syndrome-3.001.jpeg)
+![You're an overworker](/images/imposter-syndrome-3.001.jpeg)
 
 You overwork to prove to everyone around you that you're good enough or your work is good enough. Working longer hours and running yourself into the ground obviously, means that you're amazing.
 
@@ -69,13 +76,13 @@ You forget that working smarter is better than working harder.
 
 #### You have to be the best
 
-![imposter-syndrome-4](/images/imposter-syndrome-4.001.jpeg)
+![You have to be the best](/images/imposter-syndrome-4.001.jpeg)
 
 The impostor will not let you be anything less than the best. Now imagine the perpetual cycle of trying to be the best in a world where everyone else also thinks they're supposed to be the best?
 
 #### You're a perfectionist
 
-![imposter-syndrome-5](/images/imposter-syndrome-5.001.jpeg)
+![You're a perfectionist](/images/imposter-syndrome-5.001.jpeg)
 
 You hold yourself to impossible, unbelievable and often unachievable high-standards.
 
@@ -85,7 +92,7 @@ A mistake makes you feel worthless.
 
 #### You avoid showing confidence
 
-![imposter-syndrome-11](/images/imposter-syndrome-11.001.jpeg)
+![You avoid showing confidence](/images/imposter-syndrome-11.001.jpeg)
 
 One of the most common traits that I've seen in those that suffer from impostor syndrome.
 
@@ -93,13 +100,13 @@ There's a fear of showing confidence, in that doing so could come off as cocky o
 
 #### Everyone else is doing fine
 
-![imposter-syndrome-12](/images/imposter-syndrome-12.001.jpeg)
+![Everyone else is doing fine](/images/imposter-syndrome-12.001.jpeg)
 
 The voice in the back of your head is telling you that everyone else is doing perfectly fine in life, thus everything is wrong with you. You're not that good and everyone else is better than you are.
 
 #### You're never enough
 
-![imposter-syndrome-13](/images/imposter-syndrome-13.001.jpeg)
+![You're never enough](/images/imposter-syndrome-13.001.jpeg)
 
 Impostor guilt is multi-pronged.
 
@@ -107,7 +114,7 @@ You feel like you're ever doing enough and you believe everyone else around you 
 
 #### You're a fraud
 
-![imposter-syndrome-14](/images/imposter-syndrome-14.001.jpeg)
+![You're a fraud](/images/imposter-syndrome-14.001.jpeg)
 
 When all of these things are mixed together, you've got the result of being convinced that you're not enough and you are **that** fraud.
 
@@ -178,7 +185,7 @@ By providing ourselves the time, we can start recognising our shortcomings.
 
 We need to recognise our shortcomings. We need to start the process. Don't forget this next bit… **EVERYONE** has shortcomings, but we can reframe our thinking because shortcomings are fine to have. As soon as we begin to recognise our shortcomings, our strengths shine through.
 
-If you're finding it hard to start, here's an idea. If you work in a company or organisation you may do mid-year or end of year reviews. As part of this, you may do peer reviews. If you do, give those peers the permission to give you all kinds of feedback, including the [feedback that is hard to hear](http://www.gavinelliott.co.uk/2017/10/how-to-ask-for-feedback-that-might-be-hard-to-hear/). By doing this, we can get valuable insights into our own behaviours. Let your guard down, invite the feedback in, give people the permission to do so.
+If you're finding it hard to start, here's an idea. If you work in a company or organisation you may do mid-year or end of year reviews. As part of this, you may do peer reviews. If you do, give those peers the permission to give you all kinds of feedback, including the [feedback that is hard to hear](/blog/how-to-ask-for-feedback-that-might-be-hard-to-hear/). By doing this, we can get valuable insights into our own behaviours. Let your guard down, invite the feedback in, give people the permission to do so.
 
 > Figure out who we are, don't apologise for who we are, then become even greater at who we naturally are.
 >
@@ -208,6 +215,6 @@ There is help out there. We needn't suffer anymore.
 
 Remember to be your own best friend.
 
-### I give this post as a talk
+### The original talk
 
-If you'd like me to speak at your event, [get in touch](http://www.gavinelliott.co.uk/speaking/).
+I’ve kept [the original talk and audience feedback](/talks/imposter-syndrome/) in my [speaking archive](/speaking/).

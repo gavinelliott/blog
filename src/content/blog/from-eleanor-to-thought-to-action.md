@@ -30,7 +30,7 @@ The conversation I keep having with myself is this, how do you design for that w
 
 ## The pattern I keep seeing
 
-Over the last year, I’ve been building small products — [Your Season Guide](https://yourseasonguide.com), [Best AI Things](https://bestaithings.com), [CleanReader](/blog/cleanreader/), [CV Anywhere](https://cvanywhere.com), [GPT Wrapper Apps](https://gptwrapperapps.com) and [Tonen](https://usetonen.com). None of them were built to be “the big one”. They were experiments.  
+Over the last year, I’ve been building small products — [Your Season Guide](https://yourseasonguide.com), [Best AI Things](https://bestaithings.com), [CleanReader](/shipped/cleanreader/), [CV Anywhere](https://cvanywhere.com), [GPT Wrapper Apps](https://gptwrapperapps.com) and [Tonen](https://usetonen.com). None of them were built to be “the big one”. They were experiments.
 
 The goal was to learn by doing. Remove blockers. Get something real in front of people. And each time, the same thing happens:  
 

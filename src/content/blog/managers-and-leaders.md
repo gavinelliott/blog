@@ -8,13 +8,13 @@ I want to share my thoughts on managers and leaders who can't or won't manage an
 
 > **TLDR;** Managers and leaders who are unable to manage or lead (for lots of reasons) can break delivery, momentum and morale and therefore render people, teams and entire organisations ineffective.
 
-I recently shared my thoughts on [measuring effectiveness](https://www.gavinelliott.co.uk/posts/measuring-effectiveness/) and how to measure whether you are or aren't.
+I recently shared my thoughts on [measuring effectiveness](/blog/measuring-effectiveness/) and how to measure whether you are or aren't.
 
 ---
 
 ### Management and leadership
 
-Many years ago, I said [management was good leadership](https://www.gavinelliott.co.uk/posts/management-is-great-leadership/).
+Many years ago, I said [management was good leadership](/blog/management-is-great-leadership/).
 
 Whilst I still believe some of it, my experience has grown over the years to understand the differences between both fundamentally.
 
@@ -108,7 +108,7 @@ It will take some reflection.
 
 You may be an established leader of leaders or a new manager who hasn't done management before.
 
-You may be in a position where you're trying to build a [functioning environment](https://medium.com/@gavinelliott/functioning-environments-as-part-of-your-organisations-cultural-agenda-c50ff5d8ccd8) or [effective team](https://www.gavinelliott.co.uk/posts/measuring-effectiveness/), and you can't seem to make it happen and need support guidance or support, or you're stuck, you've gotten so far, you won't do anything else, you're frozen.
+You may be in a position where you're trying to build a [functioning environment](https://medium.com/@gavinelliott/functioning-environments-as-part-of-your-organisations-cultural-agenda-c50ff5d8ccd8) or [effective team](/blog/measuring-effectiveness/), and you can't seem to make it happen and need support guidance or support, or you're stuck, you've gotten so far, you won't do anything else, you're frozen.
 
 As I've said, it doesn't matter what level you are at or where you sit within your organisation. The effectiveness of your management or leadership impacts people and the organisation itself.
 
@@ -150,7 +150,7 @@ You can.
 
 Just start.
 
-Here's a group of [management and leadership books](https://www.gavinelliott.co.uk/recommendedbooks/#management-and-leadership) that I've read, which I know will help you out.
+Here's a group of [management and leadership books](/recommended-reads/#management-and-leadership-books) that I've read, which I know will help you out.
 
 You can get extra support and help by getting a mentor or coach, too. I highly recommend this route.
 

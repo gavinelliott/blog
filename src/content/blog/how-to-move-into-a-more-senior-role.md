@@ -1,7 +1,14 @@
 ---
-title: 'How to move into a more Senior Role'
-description: 'Lessons from moving into senior design and leadership roles: listening, earning trust, taking responsibility and helping a team make progress.'
+title: 'How to move into a senior design role'
+description: 'How to tell when you’re ready for a senior design role, with examples of earning trust, taking responsibility and helping other designers make decisions.'
+updatedDate: '2026-12-26'
 pubDate: '2014-11-18'
+---
+
+**December 2026.** If you’re wondering whether you’re ready for a senior design role, think about the last time a piece of work got stuck. Did you spot why? Who did you bring into the conversation? What could the team do afterwards that they couldn’t do before?
+
+Those are the sorts of examples I’d take into a conversation about progression. I wrote the [list below](#moving-up-the-chain) in 2014. I’ve since had to ask myself [how much I still wanted to design](/blog/gav-do-you-still-design/).
+
 ---
 
 When I was younger I was always fairly independent, head strong and forthright. I'm glad I still am.
@@ -14,7 +21,7 @@ My first senior role in the industry was my very first job at 22yrs old. I was f
 
 It wasn't my first job where I'd took a little piece of seniority. In earlier jobs I had led teams. When I was 17 I led my first team running a group of 5 game reviewers from around the world and working with the largest game publishers.
 
-Following a few years of freelance I joined an agency and quickly took on a more senior role, then came my time at Codeworks where I worked with a team to establish the DIBI Conference and ultimately took as much control as I could over that. I'm aware this could have come across negatively to the team who had helped in its original creation?—?sorry guys.
+Following a few years of freelance I joined an agency and quickly took on a more senior role, then came my time at Codeworks where I worked with a team to establish the DIBI Conference and ultimately took as much control as I could over that. I'm aware this could have come across negatively to the team who had helped in its original creation, sorry guys.
 
 Then there were was more time spent freelancing, working within an agency, being the Senior Designer at a startup, creating and running [Industry Conf](http://industryconf.com) and joining [traveljunction.com](https://traveljunction.com) as the Head of UX.
 
@@ -50,7 +57,7 @@ Over the years I've found that there's a couple of good things that constitute w
 
 10. **You actively take control.** Becoming a leader and more senior is earned. Everyone around you knows that you've exhibited signs of being a leader if they were asked, even if your job title doesn't say it. Alternatively if the people around you don't want to be led by you then you're not even close to leading. By leading you get the right stuff done and make good progress.
 
-11. **You can be a PITA.** But you're a good PITA. Everything you do is for the good of the people around you and the good of the product or thing you're working on. Most PITA make things difficult, are negative for no reason at all or generally just cause a nuisance and stop progress. A good PITA asserts a level of control like Zeus himself. A good PITA will control something in a way you may not agree with but will generally deliver what you've wanted and more. They have their own way of doing things?—?but are damn good at it.
+11. **You can be a PITA.** But you're a good PITA. Everything you do is for the good of the people around you and the good of the product or thing you're working on. Most PITA make things difficult, are negative for no reason at all or generally just cause a nuisance and stop progress. A good PITA asserts a level of control like Zeus himself. A good PITA will control something in a way you may not agree with but will generally deliver what you've wanted and more. They have their own way of doing things but are damn good at it.
 
 12. **Are good.** They're good at what they do. Whether that be their core skill set, multiple skill sets or leadership itself. Good seniors and leaders have the experience to take you to where you need to go and know how fast to go with it. You're good at knowing that things need to be done in a certain timeframe and can explain that to those around you.
 

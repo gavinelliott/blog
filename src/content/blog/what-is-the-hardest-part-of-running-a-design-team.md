@@ -26,7 +26,7 @@ Sell/Preach the value of your profession up the chain, these days in any organis
 
 ### Develop your team
 
-To develop your team you have to know them. Know them well enough so the personal and professional development becomes easy for you to support them with.
+To develop your team you have to know them. That includes [the designers who are at the same level as you](/blog/managing-ics-who-are-a-similar-level-to-yourself/). Know them well enough so the personal and professional development becomes easy for you to support them with.
 
 ### Listen to your team
 
@@ -36,4 +36,4 @@ They're on the front line, often working with other professions and personalitie
 
 You're not supposed to be there until you retire. You're there to let everyone in your team have the chance at taking your job at some point in their career.
 
-Hope that helps. If you want to know more, [send me an email](http://www.gavinelliott.co.uk/contact/).
+Hope that helps. If you want to know more, [get in touch on LinkedIn](https://www.linkedin.com/in/gavin-elliott-1326a741/).

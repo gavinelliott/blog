@@ -1,14 +1,14 @@
 ---
-title: "Managing IC's who are a similar level to yourself"
+title: "Managing individual contributors at your own level"
 description: 'Guidelines for managing individual contributors at your level.'
 pubDate: '2023-06-09'
 ---
 
 Having been a manager of people for many years now, I often get asked questions to help and support other managers in their roles.
 
-There are a few companies now who have duel track frameworks, one track for management and another track for individual contributors. 
+There are a few companies now who have dual-track frameworks, one track for management and another track for individual contributors.
 
-The duel track framework can be a learning curve for managers as they begin managing ICs were are at an equal level to themselves. Over the last couple of years, this has become an often asked question:
+The dual-track framework can be a learning curve for managers as they begin managing ICs who are at an equal level to themselves. Over the last couple of years, this has become a question I’m often asked.
 
 > Do you have any advice for managing an individual contributor who is at the same level as myself?
 

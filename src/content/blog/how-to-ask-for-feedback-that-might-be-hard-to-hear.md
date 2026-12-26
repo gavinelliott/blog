@@ -1,10 +1,17 @@
 ---
 title: 'How to ask for feedback that might be hard to hear'
-description: 'A guide to requesting and receiving constructive feedback effectively.'
+description: 'How to ask your manager or teammates for honest feedback, with an example from a design review and a message you can adapt for your next peer review.'
+updatedDate: '2026-12-26'
 pubDate: '2017-10-04'
 ---
 
-Recently I've been giving a talk on [impostor syndrome](http://www.gavinelliott.co.uk/talks/imposter-syndrome/). As part of that, I discuss strengths and shortcomings.
+**A practical example, December 2026.** Say you’ve just run a design review. You could ask your design lead, “When I explained why we’d ruled out the other option, did I give anyone a chance to disagree? Where would you have stopped me?”
+
+That gives them a particular moment to talk about. If you’re [working with a mentor](/blog/creating-a-mentor-programme/), take the answer along to your next conversation. There’s a [longer message for a peer review](#how-to-ask-for-the-feedback) further down.
+
+---
+
+Recently I've been giving a talk on [impostor syndrome](/talks/imposter-syndrome/). As part of that, I discuss strengths and shortcomings.
 
 An approach to recognising shortcomings should be a good thing. Without recognising your shortcomings we will never truly recognise our strengths.
 

@@ -19,7 +19,7 @@ Some parts went well, some parts could have gone better. I've made mistakes yet 
 
 I never had the option to choose whether I wanted to be a manager, it's always managed to be something I've been thrust into.
 
-I've a varied background having spent time in the military before starting my career in the digital industry. The military helped. Hierarchical in nature with a command structure, it was easy to find yourself in a position of management. It was never something I would shy away from, more so as [my impostor syndrome](https://www.gavinelliott.co.uk/2017/11/impostor-syndrome/) wouldn't let me.
+I've a varied background having spent time in the military before starting my career in the digital industry. The military helped. Hierarchical in nature with a command structure, it was easy to find yourself in a position of management. It was never something I would shy away from, more so as [my impostor syndrome](/blog/impostor-syndrome/) wouldn't let me.
 
 Even though I'm reserved and an introvert, I always felt managing people was a thing I could do.
 

@@ -10,7 +10,7 @@ There's a lot going on*.
 
 ## The approach to consistency
 
-We follow an agile method of working. By that I'm describing the real agile, the [being agile](http://www.gavinelliott.co.uk/2016/09/a-stand-up-retro-or-planning-does-not-make-you-agile/) \*not\* doing agile.
+We follow an agile method of working. By that I'm describing the real agile, the [being agile](/blog/a-stand-up-retro-or-planning-does-not-make-you-agile/) \*not\* doing agile.
 
 If you follow government design, you'll know that we work through stages. These are discovery, alpha, private and public beta and live. They are stages through a services life-cycle.
 

@@ -1,13 +1,18 @@
 ---
-title: 'Professional progression'
-description: 'Understanding the journey from junior to director level roles in design.'
+title: 'Career progression in design, from junior designer to director'
+description: 'My notes from Camp Digital on how the balance between design work, mentoring and leadership changes as you progress from junior designer to director.'
+updatedDate: '2026-12-26'
 pubDate: '2018-06-12'
 heroImage: '/images/professional-progression-talk.jpg'
 ---
 
-![professional progression](/images/professional-progression-talk.jpg)
+**December 2026.** At Camp Digital in 2018 I put percentages against how much of your time you might spend designing, learning and leading at each stage of your career. By director level I’d put 80% against strategy and leadership. What I didn’t ask was how much of the design work you’d actually want to give up. I’ve since written about [what I got wrong about career progression](/blog/what-i-got-wrong-about-career-progression/).
 
-I recently gave a talk at Camp Digital on [professional progression](http://www.gavinelliott.co.uk/talks/professional-progression/). I took the attendees through multiple aspects of what they should be doing in their careers in order to progress.
+These are my original talk notes.
+
+---
+
+I recently gave a talk at Camp Digital on [professional progression](/speaking/#year-2018). I took the attendees through multiple aspects of what they should be doing in their careers in order to progress.
 
 A section of the talk is dedicated to my own working theory about time, skill levels and focus.
 
@@ -31,7 +36,7 @@ In most cases a person should be focusing on three things;
 
 The time measurements and skill levels look a bit like this.
 
-![professional progression](/images/personal-development.001.jpeg)
+![How design practice, development and leadership change from junior to director](/images/personal-development.001.jpeg)
 
 What should your focus be in that, in order for you to keep progressing? Remember that you can progress personally, professionally (skill) or in your career (level). You're aiming for a steady mix of all three.
 
@@ -51,7 +56,7 @@ Let's take a look at the specifics of those percentages.
 
 #### Junior to senior levels
 
-Not a lot changes from Junior to Senior, you should be focusing a lot on the practitioner side of your role. This is your time to shine in terms of the what and how of the things you do. The personal development in these should be based around communication, listening and getting a mentor. Professional development in these levels should be making you a better practitioner and any learning which may support the business. Community building should be supporting the business in terms of building practices or communities of professions.
+Not a lot changes from Junior to Senior, you should be focusing a lot on the practitioner side of your role. This is your time to shine in terms of the what and how of the things you do. The personal development in these should be based around communication, listening and [getting a mentor](/blog/creating-a-mentor-programme/). Professional development in these levels should be making you a better practitioner and any learning which may support the business. Community building should be supporting the business in terms of building practices or communities of professions.
 
 #### Lead level
 
@@ -63,4 +68,4 @@ Directorship of a business is a larger dynamic shift that other roles. Most of y
 
 - - - - - -
 
-I hope this helps. If you've got any questions drop me a [tweet](https://twitter.com/gavinelliott) or an [email](http://www.gavinelliott.co.uk/contact/).
+I hope this helps. If you've got any questions [get in touch on LinkedIn](https://www.linkedin.com/in/gavin-elliott-1326a741/).

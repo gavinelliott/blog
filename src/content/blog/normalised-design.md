@@ -16,7 +16,7 @@ My hope is that it leaves you more creative or gives you more freedom to think a
 
 Instead of fixating on crow-baring your content into a design that looks like everything else because you usually see it like that isn't a good reason to do it 'like that'. You run the risk of continuing trends just for the sake of it.
 
-If you ever think you're doing something because it's usual, I implore you to get up and do something completely different to what you were doing 10 seconds before it. Always do something for [a purpose](http://www.gavinelliott.co.uk/2011/03/with-purpose/ "Design with purpose").
+If you ever think you're doing something because it's usual, I implore you to get up and do something completely different to what you were doing 10 seconds before it. Always do something for a purpose.
 
 Walk around, take 5 minutes to yourself, go and make yourself a cuppa, kick back in your seat, shut your eyes and visualise anything but usual.
 

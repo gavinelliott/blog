@@ -43,3 +43,13 @@ The critical image-processing path is mitigated by passthrough rendering; the de
 ## Social images
 
 Use the versioned pipeline documented in [scripts/social-image/README.md](scripts/social-image/README.md). Set the resulting public path in the post’s `socialImage` frontmatter.
+
+## Search and discovery
+
+For new writing, use the Markdown filename without its extension as the article ID. Choose two related posts in `src/data/related-reading.ts` and link back to the new piece from a relevant older one. Add the ID to the appropriate collections in `src/data/topics.ts`. Keep the original publication date. Set `updatedDate` when the article changes substantially. The sitemap uses the same dates as the article metadata.
+
+Run `npm run build` then `node --test tests/search-visibility.test.mjs` to check the sitemap, metadata, links, image dimensions and IndexNow logic. The tests simulate submissions locally.
+
+The IndexNow workflow waits for the master commit to appear at https://gavinelliott.co.uk/search-pages.json. It compares the live page fingerprints with the last successful run and checks the public key before notifying IndexNow. If the cache has expired, it tries to capture the preceding live version during the build. If neither is available, it seeds the baseline by submitting all current public URLs. This cannot recover deletions without a previous list.
+
+If deployment is late or a submission fails, check production and rerun the workflow for the current master release. Check Bing Webmaster Tools for receipt and use URL Inspection in Bing and Google Search Console to verify indexing separately.

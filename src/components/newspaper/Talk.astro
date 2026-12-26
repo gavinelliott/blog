@@ -6,7 +6,7 @@ const talk = await getEntry('talks',Astro.props.talkId || 'imposter-syndrome');
 if (!talk) throw new Error('Talk not found');
 const { Content } = await render(talk);
 ---
-<Layout title={`${talk.data.title} | Gav Elliott`} description={talk.data.description} image="/impostor-syndrome-talk.jpg">
+<Layout title={`${talk.data.title} talk and audience feedback | Gav Elliott`} description={talk.data.description} image="/impostor-syndrome-talk.jpg">
  <main id="main" tabindex="-1" class="talk-edition">
   <nav class="talk-breadcrumb" aria-label="Breadcrumb"><a href="/speaking/">Speaking & talks</a><span aria-hidden="true">/</span><span aria-current="page">Impostor Syndrome</span></nav>
   <header class="talk-heading"><p class="eyebrow">From the talk archive</p><h1>Impostor<br/>Syndrome<span>.</span></h1><p>The original description, audience feedback and writing behind the talk.</p></header>

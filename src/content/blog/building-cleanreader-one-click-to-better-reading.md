@@ -24,6 +24,6 @@ I've used it every day since building it. And now it's out there for anyone who 
 
 If you read a lot online and you're fed up with the clutter, give it a go.
 
-[Try CleanReader](/shipped/cleanreader)
+[Try CleanReader](/shipped/cleanreader/)
 
 Let me know what you think. I'm still building and iterating. 

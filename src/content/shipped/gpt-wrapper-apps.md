@@ -1,6 +1,6 @@
 ---
 title: 'GPT Wrapper Apps'
-description: 'A platform that helps makers, developers and founders skip the endless planning phase and move straight into building validated app ideas with detailed PRDs and market analysis.'
+description: 'How I built GPT Wrapper Apps to help makers explore app ideas, check the market and write a product brief before they start building.'
 date: '2025-01-11'
 stack: 'Next.js, TypeScript, Tailwind CSS'
 status: 'Live'
@@ -44,7 +44,7 @@ That's why every idea on GPT Wrapper Apps comes with:
 
 ## Behind the scenes
 
-I built this over evenings and weekends, using the same principles I've written about on [my "Shipped" page](https://gavinelliott.co.uk/shipped). The focus was always on creating something lightweight but genuinely useful.  
+I built this over evenings and weekends, using the same principles I've written about on [my "Shipped" page](/shipped/). The focus was always on creating something lightweight but genuinely useful.
 
 - I designed the scoring system to cut through bias and give builders confidence.  
 - I structured the PRDs to feel like professional product manager output, not just a list of features.  

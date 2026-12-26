@@ -1,12 +1,12 @@
 import { defineConfig, passthroughImageService } from 'astro/config';
 import { unified } from '@astrojs/markdown-remark';
-import sitemap from '@astrojs/sitemap';
+import { searchPages } from './scripts/search-pages.mjs';
+import markdownImages from './scripts/markdown-images.mjs';
 
-// https://astro.build/config
 export default defineConfig({
 	site: 'https://gavinelliott.co.uk',
 	output: 'static',
-	integrations: [sitemap({ filter: (page) => (!new URL(page).pathname.startsWith('/work/') || ['/work/', '/work/roundtails/'].includes(new URL(page).pathname)) && !['/blog', '/blog/'].includes(new URL(page).pathname) })],
+	integrations: searchPages(),
 	server: { host: '127.0.0.1' },
 	devToolbar: { enabled: false },
 	image: {
@@ -16,7 +16,7 @@ export default defineConfig({
 		remotePatterns: []
 	},
 	compressHTML: true, // Compress HTML output
-	markdown: { processor: unified(), syntaxHighlight: 'prism' },
+	markdown: { processor: unified({ rehypePlugins: [markdownImages] }), syntaxHighlight: 'prism' },
 	build: {
 		inlineStylesheets: 'auto', // Automatically inline smaller stylesheets
 		assets: 'assets', // Custom directory for generated assets

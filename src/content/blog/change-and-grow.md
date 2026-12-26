@@ -4,7 +4,7 @@ description: 'Reflecting on team growth and transitioning to new opportunities.'
 pubDate: '2020-10-11'
 ---
 
-5 years ago I wrote '[It's time for something new](https://www.gavinelliott.co.uk/posts/its-time-for-something-new/)'.
+5 years ago I wrote '[It's time for something new](/blog/its-time-for-something-new/)'.
 
 I'd decided to leave traveljunction and join the Department for Work and Pensions (DWP) under Ben Holliday's design leadership.
 

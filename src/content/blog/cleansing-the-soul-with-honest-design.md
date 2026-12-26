@@ -8,7 +8,7 @@ Back in late 2013, shortly after I joined traveljunction.com, I managed to inter
 
 I'd known of Tim for a while before joining the company and as we began to talk more internally, I knew our views on design synced up really well which made him a good hire and in reality I needed some help.
 
-Before I joined, traveljunction.com lacked [design principles](http://www.gavinelliott.co.uk/2015/02/design-team-ethos/) and process, but travel industry design as a whole was lacking something even greater.
+Before I joined, traveljunction.com lacked [design principles](/blog/design-team-ethos/) and process, but travel industry design as a whole was lacking something even greater.
 
 Time and time again we've heard of air fares randomly jacking up because we use a different IP or chose different options in the checkout process, never-mind the dark patterns that we see auto adding you to newsletters when you think you've opted out.
 

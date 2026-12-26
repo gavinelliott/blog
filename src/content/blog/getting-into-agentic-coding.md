@@ -10,6 +10,8 @@ In this post, I'm going to talk about my journey from design leadership to build
 
 This article contains affiliate links for [Zero to Shipped](https://zerotoshipped.com?aff=2j0k1), [Codefa.st](https://codefa.st/?via=gavin-elliott), [Shipfa.st](https://shipfa.st/?via=gavin), and [Lovable](https://lovable.dev?via=gavin-elliott). If you make a purchase through any of these links, I'll receive a small commission.
 
+I’ve since written down [the brief I’d give an AI coding agent](/blog/how-to-brief-an-ai-coding-agent/), including a worked example and a template you can use.
+
 ## Starting out
 
 Agentic coding wasn't something I planned. It wasn't even something I knew the name for when I started. I just wanted to build things. On my own. Without asking someone else to pick up the technical side. For years that had been my ultimate dream.

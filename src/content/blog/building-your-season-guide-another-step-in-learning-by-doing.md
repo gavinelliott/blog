@@ -12,7 +12,7 @@ I didn't build [Your Season Guide](https://yourseasonguide.com) because I'm a co
 
 That moment where you believe you might actually be able to build something. That's everything.
 
-So I gave it a go. Just like I did with Best AI Things. Just like I've done with every product I've launched over the last few months like [CleanReader](https://gavinelliott.co.uk/blog/building-cleanreader-one-click-to-better-reading/). These projects aren't big bets. They're small focused experiments designed to teach me something new. To test how far [agentic coding](https://gavinelliott.co.uk/blog/getting-into-agentic-coding/) can go. To learn by doing.
+So I gave it a go. Just like I did with Best AI Things. Just like I've done with every product I've launched over the last few months like [CleanReader](/blog/building-cleanreader-one-click-to-better-reading/). These projects aren't big bets. They're small focused experiments designed to teach me something new. To test how far [agentic coding](/blog/getting-into-agentic-coding/) can go. To learn by doing.
 
 ## A mix of form and function
 

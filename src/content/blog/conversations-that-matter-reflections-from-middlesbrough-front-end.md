@@ -25,7 +25,7 @@ Confidence builds when you try something, see it take shape and realise you did 
 
 ## 2. Getting from 0 to 1 is the hard part
 
-Everyone gets stuck at the start. The blank screen. The idea that's too big. The fear of wasting time. And as I've said before in my [post about getting into agentic coding](https://gavinelliott.co.uk/blog/getting-into-agentic-coding), having the wrong stack or not understanding which stack you should use can make it far harder. Here's a few helpers:
+Everyone gets stuck at the start. The blank screen. The idea that's too big. The fear of wasting time. And as I've said before in my [post about getting into agentic coding](/blog/getting-into-agentic-coding/), having the wrong stack or not understanding which stack you should use can make it far harder. Here's a few helpers:
 
 [Codefa.st](https://codefa.st/?via=gavin-elliott) is designed for those with entrepreneurial spirit, it's an accelerated learning path to build your SaaS or online business even if you have no coding experience. It teaches the essentials and helps you launch fast using AI to assist with development. Its three-part structure gives you everything from the basics to launching a product. The frontend, backend and business stack are all handled with just enough support and flexibility.
 

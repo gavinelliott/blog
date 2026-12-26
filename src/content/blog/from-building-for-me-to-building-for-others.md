@@ -1,6 +1,6 @@
 ---
 title: 'From Building for Me to Building for Others'
-description: 'A reflection on the journey from personal prototypes to building CV Anywhere - a product that helps others manage, update, and share professional CVs as clean, responsive webpages.'
+description: 'Why I built CV Anywhere, a way to tailor a CV and share it as a web page.'
 pubDate: '2025-07-23'
 ---
 

@@ -43,4 +43,4 @@ Build the thing.**
 
 ---
 
-_Originally inspired by my blog post from 2016: [A Letter from the Future](https://gavinelliott.co.uk/blog/a-letter-from-the-future/)_ 
+_Originally inspired by my blog post from 2016: [A Letter from the Future](/blog/a-letter-from-the-future/)_

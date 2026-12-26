@@ -29,7 +29,7 @@ I struggled at first, then found my feet, then I started to run.
 
 If I thought Midjourney and ChatGPT were a 🍄, this was a 🍄 and a ⭐ together. 
 
-![Boris from GoldenEye saying "I am invincible!"](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExbTd3bG1qbWNteHg4N2xmb2E0MHRmcXAzMmhodm9hdXpyNm95amJqNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/nLFzTFDMe2Ygw/giphy.gif)
+[Boris from GoldenEye saying “I am invincible!”](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExbTd3bG1qbWNteHg4N2xmb2E0MHRmcXAzMmhodm9hdXpyNm95amJqNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/nLFzTFDMe2Ygw/giphy.gif)
 
 ### All-in
 

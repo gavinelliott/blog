@@ -6,7 +6,7 @@ pubDate: '2020-11-01'
 
 The first days of any new role are always a bit of a whirlwind.
 
-The change in my role within the Department for Work and Pensions (DWP) over the last few weeks was one I needed. [As I've mentioned](/posts/change-and-grow/), the role I started wasn't the role that it ended up being. There is more to write about that in future.
+The change in my role within the Department for Work and Pensions (DWP) over the last few weeks was one I needed. [As I've mentioned](/blog/change-and-grow/), the role I started wasn't the role that it ended up being. There is more to write about that in future.
 
 The benefit I had in my first days is that I knew a lot of the people I'd be working with. Importantly I knew who my new manager would be and my 'C-level'.
 
@@ -16,7 +16,7 @@ We have a great working relationship and matching enthusiasm to do the right thi
 
 ### My first days in government
 
-In 2015 when I joined the DWP and Government, I kept a [little note](/posts/2-years-ago/) of my first 10 days. I listed my thoughts, musings and observations.
+In 2015 when I joined the DWP and Government, I kept a [little note](/blog/2-years-ago/) of my first 10 days. I listed my thoughts, musings and observations.
 
 ### My first days in a new role
 
